@@ -30,10 +30,10 @@ I care about making these systems easier to connect, operate, and maintain. I wo
 
 | Project | What it does |
 | --- | --- |
-| 🧬 [BiometrikServices](https://github.com/PutraOktav/BiometrikServices) | BPJS fingerprint and Frista biometric integration. |
-| 🏥 [AnjunganMandiriSEP](https://github.com/PutraOktav/AnjunganMandiriSEP) | Patient self-service project adapted for SIMRS Khanza. |
-| 🔔 [AntrianPerkara](https://github.com/PutraOktav/AntrianPerkara) | Queue calling system for court services. |
-| 🎮 [MedievalRPG](https://github.com/PutraOktav/MedievalRPG) | A small JavaScript 2D RPG project. |
+| 🌐 [PutraOktav.github.io](https://github.com/PutraOktav/PutraOktav.github.io) | Personal portfolio site. |
+| 🐟 [FishCalculatorVue](https://github.com/PutraOktav/FishCalculatorVue) | Fish calculator built with Vue. |
+| 🐠 [FishCalculatorReact](https://github.com/PutraOktav/FishCalculatorReact) | Fish calculator built with React. |
+| 🧪 [VuePractice](https://github.com/PutraOktav/VuePractice) | Vue learning and practice project. |
 
 ## 🎨 Tools and technologies
 
@@ -62,7 +62,6 @@ I use these across different projects; the stack varies with the needs of each a
 <div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=PutraOktav&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=A78BFA&text_color=C9D1D9" alt="GitHub statistics for PutraOktav" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PutraOktav&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Most used languages on PutraOktav's public repositories" />
 
 </div>
 
